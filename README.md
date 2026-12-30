@@ -1,6 +1,8 @@
 ## Hi there 👋
 
 Im Josh, currenty taking a Bachelor of Computer Engieering.
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Jwindar)](https://git.io/streak-stats)
 <!--
 **Jwindar/Jwindar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
