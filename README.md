@@ -2,7 +2,7 @@
 
 I'm a Computer Engineering student. I build things I want and need to make everyday work a little faster and more efficient. When something turns out useful, I put it up here so anyone else can use it too.
 
-I work on both software and hardware, including custom PCBs and small hardware builds[^1] you can check out in my repositories.
+I work on both software and hardware, including custom PCBs and small hardware builds you can check out in my repositories.
 
 > [!NOTE]
 > I'm no expert and not an electronics engineer, so my PCB layouts and hardware builds won't be perfect. If you spot a mistake or a better way to wire something up, feel free to open an issue or a pull request.
@@ -35,6 +35,4 @@ I work on both software and hardware, including custom PCBs and small hardware b
 
 <a href="https://www.credly.com/badges/eb6ff9b8-a426-4e67-8ab8-471e414dd562/public_url">
   <img src="https://images.credly.com/size/220x220/images/d358c04b-d081-424f-8221-d5d63f76c144/blob" width="120" alt="CompTIA Tech+ Certification" />
-</a>
-
-[^1]: Schematics, parts lists, and board files live inside each hardware repository when available.
+</a>  
