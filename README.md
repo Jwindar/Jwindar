@@ -23,7 +23,7 @@ I work on both software and hardware, including custom PCBs and small hardware b
 - `Claude` and `ChatGPT`: debugging, refactoring, and working through unfamiliar code.
 - `OpenRouter`: switching between models through one API endpoint.
 - `Claude-mem`: keeping project context across sessions instead of starting fresh every time.
-
+</details>
 
 ### Stats
 
